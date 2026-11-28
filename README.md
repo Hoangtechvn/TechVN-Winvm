@@ -1,6 +1,6 @@
 # winvm - Windows 11 và Linux trên GitHub Codespaces
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Hoang-VN-CT-TECH/TechVN-Winvm)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Hoangtechvn/TechVN-Winvm)
 
 Tạo Codespace từ repo này, terminal tự chạy `winvm.py`: tải ISO, cài Windows tự động bằng QEMU,
 rồi cho bạn vào bằng RDP (Tailscale) hoặc xem màn hình qua cổng web **riêng tư** của Codespaces.
@@ -9,7 +9,7 @@ rồi cho bạn vào bằng RDP (Tailscale) hoặc xem màn hình qua cổng web
 
 **Qua GitHub Codespaces:**
 
-[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Hoang-VN-CT-TECH/TechVN-Winvm)
+[![Open in GitHub Codespaces](https://github.com/codespaces/badge.svg)](https://codespaces.new/Hoangtechvn/TechVN-Winvm)
 
 1. Bấm nút **Open in GitHub Codespaces** ở trên (hoặc **Code → Codespaces → Create codespace**) và nên chọn máy **4-core / 16GB RAM** trở lên.
 2. Terminal tự mở và hiện menu. Bấm link cổng **6080** (hoặc link terminal in ra) là vào thẳng màn hình máy ảo. Lần đầu VS Code có thể hỏi "Allow automatic tasks" → bấm **Allow**.
